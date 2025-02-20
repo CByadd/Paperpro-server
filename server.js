@@ -6,6 +6,10 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
+app.get('/status', (req, res) => {
+    res.status(200).json({ message: 'Server is running' });
+  });
+
 const FILE_PATH = "./questions.json";
 
 // Read questions from JSON file
