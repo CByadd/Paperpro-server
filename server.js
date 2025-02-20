@@ -10,6 +10,13 @@ app.get('/status', (req, res) => {
     res.status(200).json({ message: 'Server is running' });
   });
 
+  app.use(cors({
+    origin: '*', // Allows requests from any domain
+    methods: 'GET,POST,PUT,DELETE',
+    allowedHeaders: 'Content-Type'
+  }));
+  
+
 const FILE_PATH = "./questions.json";
 
 // Read questions from JSON file
