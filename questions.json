@@ -1,0 +1,150 @@
+{
+  "JavaScript": [
+    {
+      "id": 1740000000001,
+      "question": "What is JavaScript?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000002,
+      "question": "What are JavaScript data types?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000003,
+      "question": "What is the purpose of 'use strict' in JavaScript?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000004,
+      "question": "Explain the difference between var, let, and const.",
+      "marks": 4
+    },
+    {
+      "id": 1740000000005,
+      "question": "What are JavaScript closures?",
+      "marks": 8
+    },
+    {
+      "id": 1740000000006,
+      "question": "Explain event delegation in JavaScript.",
+      "marks": 8
+    },
+    {
+      "id": 1740000000007,
+      "question": "What is the difference between synchronous and asynchronous programming in JavaScript?",
+      "marks": 16
+    }
+  ],
+  "Python": [
+    {
+      "id": 1740000000008,
+      "question": "What is Python used for?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000009,
+      "question": "What is indentation in Python?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000010,
+      "question": "What is PEP 8 in Python?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000011,
+      "question": "What are Python decorators?",
+      "marks": 4
+    },
+    {
+      "id": 1740000000012,
+      "question": "Explain list comprehension in Python.",
+      "marks": 8
+    },
+    {
+      "id": 1740000000013,
+      "question": "What is the difference between deep copy and shallow copy in Python?",
+      "marks": 8
+    },
+    {
+      "id": 1740000000014,
+      "question": "Describe the Global Interpreter Lock (GIL) in Python and its impact on multithreading.",
+      "marks": 16
+    }
+  ],
+  "Node.js": [
+    {
+      "id": 1740000000015,
+      "question": "What is Node.js?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000016,
+      "question": "What is npm?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000017,
+      "question": "What is the difference between Node.js and JavaScript?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000018,
+      "question": "Explain the event loop in Node.js.",
+      "marks": 4
+    },
+    {
+      "id": 1740000000019,
+      "question": "What are streams in Node.js?",
+      "marks": 8
+    },
+    {
+      "id": 1740000000020,
+      "question": "How does Node.js handle asynchronous operations?",
+      "marks": 8
+    },
+    {
+      "id": 1740000000021,
+      "question": "What is clustering in Node.js, and how does it improve performance?",
+      "marks": 16
+    }
+  ],
+  "C": [
+    {
+      "id": 1740000000022,
+      "question": "What is C programming?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000023,
+      "question": "What is a variable in C?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000024,
+      "question": "What is a function in C?",
+      "marks": 2
+    },
+    {
+      "id": 1740000000025,
+      "question": "Explain pointers in C.",
+      "marks": 4
+    },
+    {
+      "id": 1740000000026,
+      "question": "What are function pointers in C?",
+      "marks": 8
+    },
+    {
+      "id": 1740000000027,
+      "question": "What is the difference between malloc and calloc?",
+      "marks": 8
+    },
+    {
+      "id": 1740000000028,
+      "question": "Describe memory management in C and its importance.",
+      "marks": 16
+    }
+  ]
+}
